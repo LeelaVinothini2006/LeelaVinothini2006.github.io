@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Leela Vinothini R| Aspiring Full Stack Web Developer</title>
+<meta name="description" content="Leela Vinothini is a B.Tech CSE student at Amrita Vishwa Vidyapeetham, Nagercoil, and an aspiring full stack web developer skilled in HTML, CSS, JavaScript and React. View her projects, internships and certifications.">
+<meta name="keywords" content="Leela Vinothini, Leela Vinothini portfolio, full stack web developer, React developer, Amrita Vishwa Vidyapeetham Nagercoil, B.Tech CSE">
+<meta name="author" content="Leela Vinothini">
+<meta property="og:title" content="Leela Vinothini | Aspiring Full Stack Web Developer">
+<meta property="og:description" content="Portfolio of Leela Vinothini: projects, internships, skills and certifications.">
+<meta property="og:type" content="website">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Leela Vinothini","jobTitle":"Aspiring Full Stack Web Developer","alumniOf":"Amrita Vishwa Vidyapeetham","sameAs":["https://github.com/LeelaVinothini2006"]}</script>
+<style>
+:root{--bg:#080d1c;--surface:#0f1730;--text:#e7ecfa;--muted:#93a0c4;--accent:#38bdf8;--accent2:#818cf8;--border:#1b2547;--shadow:0 12px 32px rgba(0,0,0,.4);color-scheme:dark}
+:root[data-theme="light"]{--bg:#f5f8ff;--surface:#ffffff;--text:#0f172a;--muted:#52607d;--accent:#0284c7;--accent2:#6366f1;--border:#dde5f5;--shadow:0 12px 32px rgba(40,60,120,.12);color-scheme:light}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--text);font-family:"Poppins","Inter",system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.65;overflow-x:hidden;transition:background .4s,color .4s}
+a{color:var(--accent);text-decoration:none}
+#net{position:fixed;inset:0;z-index:-2;pointer-events:none}
+.glow{position:fixed;width:420px;height:420px;border-radius:50%;pointer-events:none;z-index:-1;left:-999px;top:-999px;transform:translate(-50%,-50%);background:radial-gradient(circle,color-mix(in srgb,var(--accent) 16%,transparent),transparent 65%)}
+#bar{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--accent),var(--accent2));z-index:60}
+.wrap{max-width:1100px;margin:0 auto;padding:0 22px}
+header{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--bg) 80%,transparent);backdrop-filter:blur(14px);border-bottom:1px solid var(--border)}
+nav{display:flex;align-items:center;justify-content:space-between;height:64px}
+.logo{font-weight:700;font-size:1.15rem;color:var(--text)}
+.logo span{background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.links{display:flex;gap:22px;align-items:center}
+.links a{color:var(--muted);font-size:.9rem;font-weight:500;position:relative;transition:color .3s}
+.links a::after{content:"";position:absolute;left:0;bottom:-5px;height:2px;width:0;background:linear-gradient(90deg,var(--accent),var(--accent2));transition:width .3s}
+.links a:hover,.links a.active{color:var(--text)}
+.links a:hover::after,.links a.active::after{width:100%}
+#theme{background:var(--surface);border:1px solid var(--border);border-radius:20px;padding:6px 14px;color:var(--text);cursor:pointer;font-size:.78rem;font-weight:600;font-family:inherit;transition:border-color .3s,color .3s}
+#theme:hover{border-color:var(--accent);color:var(--accent)}
+section{padding:90px 0 10px}
+h2{font-size:1.8rem;margin:0 0 6px}
+h2::after{content:"";display:block;width:56px;height:4px;border-radius:2px;background:linear-gradient(90deg,var(--accent),var(--accent2));margin-top:8px}
+.sub{color:var(--muted);margin:0 0 30px}
+.hero{display:grid;gap:50px;grid-template-columns:1.25fr 1fr;align-items:center;padding:60px 0 40px;min-height:84vh}
+.badge{display:inline-flex;align-items:center;gap:9px;padding:6px 14px;border:1px solid var(--border);background:var(--surface);border-radius:99px;font-size:.8rem;color:var(--muted);margin-bottom:16px}
+.dot{width:9px;height:9px;border-radius:50%;background:#22c55e;animation:ping 2s infinite}
+@keyframes ping{0%{box-shadow:0 0 0 0 rgba(34,197,94,.6)}100%{box-shadow:0 0 0 10px rgba(34,197,94,0)}}
+.hi{color:var(--accent);font-weight:600;letter-spacing:.5px}
+h1{font-size:clamp(2.4rem,6vw,3.9rem);line-height:1.06;margin:6px 0 10px;background:linear-gradient(90deg,var(--text),var(--accent));-webkit-background-clip:text;background-clip:text;color:transparent}
+.role{font-size:1.35rem;color:var(--muted);margin:0 0 16px;min-height:2em}
+.role b{color:var(--accent)}
+.cursor{display:inline-block;width:2px;height:1.1em;background:var(--accent2);margin-left:3px;vertical-align:-3px;animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.lead{color:var(--muted);max-width:520px}
+.btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.btn{padding:12px 24px;border-radius:12px;font-weight:600;border:1px solid var(--accent);display:inline-block;transition:transform .25s,box-shadow .25s}
+.btn:hover{transform:translateY(-3px);box-shadow:0 12px 26px color-mix(in srgb,var(--accent) 35%,transparent)}
+.btn.p{background:linear-gradient(90deg,var(--accent),var(--accent2));color:#fff;border-color:transparent}
+.photo-wrap{position:relative;width:min(340px,76vw);aspect-ratio:1;margin:auto}
+.ring{position:absolute;inset:-9px;border-radius:50%;background:conic-gradient(var(--accent),var(--accent2),#22d3ee,var(--accent))}
+.photo-circle{position:absolute;inset:0;border-radius:50%;overflow:hidden;border:6px solid var(--bg);background:var(--surface)}
+.photo-circle img{display:block;width:100%;height:100%;object-fit:cover;object-position:center 8%;transform:scale(1.18);transform-origin:50% 14%}
+.marquee{overflow:hidden;border-block:1px solid var(--border);padding:15px 0;margin-top:20px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent);mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent)}
+.track{display:flex;width:max-content;animation:scroll 30s linear infinite}
+.track span{margin-right:44px;font-weight:600;color:var(--muted);white-space:nowrap;letter-spacing:.5px}
+@keyframes scroll{to{transform:translateX(-50%)}}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;margin-top:34px}
+.stat{background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:18px;text-align:center;box-shadow:var(--shadow)}
+.stat b{display:block;font-size:2.1rem;background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.stat small{color:var(--muted)}
+.grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fill,minmax(285px,1fr))}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:22px;box-shadow:var(--shadow);transition:transform .3s,border-color .3s}
+.card:hover{transform:translateY(-8px);border-color:var(--accent)}
+.card h3{margin:0 0 6px;font-size:1.05rem}
+.card p{margin:0 0 12px;color:var(--muted);font-size:.94rem}
+.tag{display:inline-block;font-size:.76rem;padding:4px 11px;border-radius:99px;background:color-mix(in srgb,var(--accent) 13%,transparent);color:var(--accent);margin:0 6px 6px 0;font-weight:600;transition:transform .2s,background .2s}
+.tag:hover{transform:scale(1.1);background:color-mix(in srgb,var(--accent) 25%,transparent)}
+.status{font-size:.72rem;color:var(--accent2);font-weight:700;text-transform:uppercase;letter-spacing:1px}
+.tl{border-left:2px solid var(--border);padding-left:26px;display:grid;gap:22px;margin-left:6px}
+.tl>div{position:relative;background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:16px 20px;box-shadow:var(--shadow)}
+.tl>div::before{content:"";position:absolute;left:-35px;top:22px;width:14px;height:14px;border-radius:50%;background:var(--accent);border:3px solid var(--bg);animation:pulse 2.5s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 color-mix(in srgb,var(--accent) 55%,transparent)}100%{box-shadow:0 0 0 12px transparent}}
+.tl h3{margin:0;font-size:1.02rem}
+.when{font-size:.8rem;color:var(--accent);font-weight:700}
+.tl p{margin:3px 0 0;color:var(--muted);font-size:.93rem}
+ul.clean{margin:0;padding-left:18px;color:var(--muted)}
+.contact{text-align:center;padding-bottom:70px}
+.contact .btns{justify-content:center}
+footer{border-top:1px solid var(--border);padding:24px 0;text-align:center;color:var(--muted);font-size:.88rem}
+.rv{opacity:0;transform:translateY(34px);transition:opacity .8s ease,transform .8s ease}
+.rv.in{opacity:1;transform:none}
+@media(max-width:800px){.hero{grid-template-columns:1fr;gap:50px;padding-top:30px;min-height:auto}.photo-wrap{order:-1;margin-top:20px}.links a.hide{display:none}.links{gap:14px}.glow{display:none}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<canvas id="net"></canvas>
+<div class="glow" id="glow"></div>
+<div id="bar"></div>
+<header><div class="wrap"><nav>
+<a class="logo" href="#home">Leela<span>.dev</span></a>
+<div class="links"><a href="#about" class="hide">About</a><a href="#skills" class="hide">Skills</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#education" class="hide">Education</a><a href="#contact">Contact</a><button id="theme" aria-label="Toggle theme">Light mode</button></div>
+</nav></div></header>
+
+<main class="wrap">
+<div class="hero" id="home">
+<div>
+<div class="badge rv"><span class="dot"></span>Open to internships &amp; placements</div>
+<div class="hi rv">Hello, I’m</div>
+<h1 class="rv">Leela Vinothini</h1>
+<p class="role rv">I’m an <b id="typed"></b><span class="cursor"></span></p>
+<p class="lead rv">Third-year B.Tech CSE student at Amrita Vishwa Vidyapeetham, Nagercoil. I turn ideas into clean, responsive web applications and I’m currently building with React and the MERN stack.</p>
+<div class="btns rv"><a class="btn p" href="#projects">View My Work</a><a class="btn" href="#contact">Contact Me</a><a class="btn" href="https://github.com/LeelaVinothini2006" target="_blank" rel="noopener">GitHub</a></div>
+</div>
+<div class="photo-wrap">
+<div class="ring"></div>
+<div class="photo-circle"><img src="photo.jpg" alt="Leela Vinothini"></div>
+</div>
+</div>
+
+<div class="marquee rv"><div class="track">
+<span>HTML</span><span>CSS</span><span>JavaScript</span><span>React</span><span>Node.js</span><span>Express</span><span>MongoDB</span><span>SQL</span><span>Java</span><span>Python</span><span>Git</span><span>Cloud Computing</span>
+<span>HTML</span><span>CSS</span><span>JavaScript</span><span>React</span><span>Node.js</span><span>Express</span><span>MongoDB</span><span>SQL</span><span>Java</span><span>Python</span><span>Git</span><span>Cloud Computing</span>
+</div></div>
+
+<div class="stats rv">
+<div class="stat"><b data-n="4">0</b><small>Internships &amp; trainings</small></div>
+<div class="stat"><b data-n="8">0</b><small>Projects built</small></div>
+<div class="stat"><b data-n="4">0</b><small>NPTEL certificates</small></div>
+<div class="stat"><b data-n="3">0</b><small>Workshops &amp; events</small></div>
+</div>
+
+<section id="about">
+<h2 class="rv">About Me</h2><p class="sub rv">Who I am and where I’m heading</p>
+<div class="grid">
+<div class="card rv" style="grid-column:1/-1"><p style="margin:0;font-size:1rem">I’m Leela Vinothini, a Computer Science and Engineering student at Amrita Vishwa Vidyapeetham, Nagercoil campus. I enjoy building user-friendly interfaces and understanding how the whole stack fits together, from front-end design to back-end logic and databases. Alongside web development, I’ve explored AI/ML, cloud computing and cyber security through internships and workshops. My goal is to join a reputed company as a full stack web developer.</p></div>
+<div class="card rv"><h3>Goal</h3><p>Become a full stack web developer at a reputed company.</p></div>
+<div class="card rv"><h3>Currently Building</h3><p>A MERN stack e-commerce web application.</p></div>
+<div class="card rv"><h3>Always Learning</h3><p>React, back-end development, cloud and applied AI.</p></div>
+</div>
+</section>
+
+<section id="skills">
+<h2 class="rv">Skills</h2><p class="sub rv">Technologies I work with and am growing in</p>
+<div class="grid">
+<div class="card rv"><h3>Front-end</h3><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span><span class="tag">React JS</span><span class="tag">Responsive Design</span></div>
+<div class="card rv"><h3>Back-end &amp; Database</h3><span class="tag">Node.js</span><span class="tag">Express</span><span class="tag">MongoDB</span><span class="tag">SQL / DBMS</span></div>
+<div class="card rv"><h3>Programming Languages</h3><span class="tag">C</span><span class="tag">Java</span><span class="tag">Python</span><span class="tag">Haskell</span></div>
+<div class="card rv"><h3>Tools &amp; Platforms</h3><span class="tag">Git &amp; GitHub</span><span class="tag">Cloud Computing</span><span class="tag">Salesforce Agentforce</span></div>
+<div class="card rv"><h3>AI / ML</h3><span class="tag">Machine Learning basics</span><span class="tag">Generative AI</span></div>
+<div class="card rv"><h3>Soft Skills</h3><span class="tag">Problem Solving</span><span class="tag">Teamwork</span><span class="tag">Quick Learner</span></div>
+</div>
+</section>
+
+<section id="projects">
+<h2 class="rv">Projects</h2><p class="sub rv">Things I’ve built and am building</p>
+<div class="grid">
+<div class="card rv tilt"><span class="status">In progress</span><h3>E-commerce Web App</h3><p>Full stack online store with product listing, cart and user accounts.</p><span class="tag">MongoDB</span><span class="tag">Express</span><span class="tag">React</span><span class="tag">Node.js</span></div>
+<div class="card rv tilt"><h3>CampusBot: Student Helpdesk Agent</h3><p>Salesforce Agentforce agent that answers facility and fee queries and never approves incomplete bookings.</p><span class="tag">Salesforce</span><span class="tag">Agentforce</span><span class="tag">Flow</span></div>
+<div class="card rv tilt"><h3>AI Lab &amp; Assignment Code Detector</h3><p>AI/ML based tool to detect similarity in lab sheets and assignment code.</p><span class="tag">AI / ML</span><span class="tag">Python</span></div>
+<div class="card rv tilt"><h3>Photo Gallery Website</h3><p>Responsive gallery website with a clean layout for all screen sizes.</p><span class="tag">HTML</span><span class="tag">CSS</span></div>
+<div class="card rv tilt"><h3>Smart WiFi</h3><p>Computer networks project implemented in Java.</p><span class="tag">Java</span><span class="tag">Networking</span></div>
+<div class="card rv tilt"><h3>Train Ticket Booking</h3><p>Java application for booking train tickets.</p><span class="tag">Java</span></div>
+<div class="card rv tilt"><h3>Electricity Bill Management</h3><p>Database project for managing customers and electricity bills.</p><span class="tag">DBMS</span><span class="tag">SQL</span></div>
+<div class="card rv tilt"><span class="status">In progress</span><h3>Smart Budget Optimizer</h3><p>Budget planning tool built with functional programming.</p><span class="tag">Haskell</span></div>
+</div>
+<p class="rv" style="margin-top:22px"><a href="https://github.com/LeelaVinothini2006" target="_blank" rel="noopener">See all repositories on GitHub →</a></p>
+</section>
+
+<section id="experience">
+<h2 class="rv">Experience &amp; Training</h2><p class="sub rv">Internships and hands-on training</p>
+<div class="tl">
+<div class="rv"><span class="when">Nov 2025</span><h3>AI &amp; ML Inplant Training · Keltron, Trivandrum</h3><p>Hands-on training in artificial intelligence and machine learning.</p></div>
+<div class="rv"><span class="when">2025</span><h3>AI/ML Internship · SMARK Solutions</h3><p>Internship in AI/ML, along with a 2-day cyber security workshop.</p></div>
+<div class="rv"><span class="when">9–20 Jun 2025</span><h3>React JS Internship · Srishti Innovative Educational Services</h3><p>Two-week internship at Kazhakkoottam, Trivandrum, building React interfaces.</p></div>
+<div class="rv"><span class="when">Cloud Computing</span><h3>Cloud Computing Course · Besant Technologies, Chennai</h3><p>15-day program covering all course topics with hands-on lab projects.</p></div>
+</div>
+</section>
+
+<section id="education">
+<h2 class="rv">Education &amp; Achievements</h2><p class="sub rv">Academics, certifications and events</p>
+<div class="grid">
+<div class="card rv"><h3>B.Tech, Computer Science &amp; Engineering</h3><p>Amrita Vishwa Vidyapeetham, Nagercoil campus<br>Currently in 3rd year</p></div>
+<div class="card rv"><h3>Certifications</h3><ul class="clean"><li>NPTEL: Cryptography (Elite + Silver)</li><li>NPTEL: Introduction to IoT (Elite + Silver)</li><li>Cloud Computing, Besant Technologies</li></ul></div>
+<div class="card rv"><h3>Events &amp; Workshops</h3><ul class="clean"><li>Solvathon, Amrita Nagercoil</li><li>Generative AI Bootcamp</li><li>Career Launch Pad Workshop</li><li>Cyber Security Workshop, SMARK Solutions</li></ul></div>
+</div>
+</section>
+
+<section id="contact" class="contact">
+<h2 class="rv" style="display:inline-block">Let’s Connect</h2>
+<p class="sub rv">I’m looking for opportunities in full stack web development. Reach out any time.</p>
+<div class="btns rv">
+<a class="btn p" href="https://mail.google.com/mail/?view=cm&to=leelavinothini2006@gmail.com" target="_blank" rel="noopener">leelavinothini2006@gmail.com</a>
+<a class="btn" href="https://github.com/LeelaVinothini2006" target="_blank" rel="noopener">GitHub</a>
+<a class="btn" href="https://www.linkedin.com/in/your-profile" target="_blank" rel="noopener">LinkedIn</a>
+</div>
+</section>
+</main>
+<footer>© 2026 Leela Vinothini · Aspiring Full Stack Web Developer</footer>
+
+<script>
+(function(){
+var d=document,r=d.documentElement;
+var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+var tb=d.getElementById('theme'),color='#38bdf8';
+function getColor(){color=getComputedStyle(r).getPropertyValue('--accent').trim()||color}
+getColor();
+tb.addEventListener('click',function(){
+var next=r.getAttribute('data-theme')==='light'?'dark':'light';
+r.setAttribute('data-theme',next);
+tb.textContent=next==='dark'?'Light mode':'Dark mode';
+getColor();
+});
+
+/* scroll progress */
+var bar=d.getElementById('bar');
+addEventListener('scroll',function(){var h=r.scrollHeight-innerHeight;bar.style.width=(h>0?scrollY/h*100:0)+'%'},{passive:true});
+
+/* mouse glow */
+var glow=d.getElementById('glow');
+addEventListener('mousemove',function(e){glow.style.left=e.clientX+'px';glow.style.top=e.clientY+'px'},{passive:true});
+
+/* typing effect */
+var words=['Aspiring Full Stack Developer','React Enthusiast','Problem Solver','Lifelong Learner'],wi=0,ci=0,del=false,t=d.getElementById('typed');
+function type(){var w=words[wi];ci+=del?-1:1;t.textContent=w.slice(0,ci);var s=del?40:80;
+if(!del&&ci===w.length){del=true;s=1400}else if(del&&ci===0){del=false;wi=(wi+1)%words.length;s=300}
+setTimeout(type,s)}
+type();
+
+/* counters */
+function count(el){var n=+el.dataset.n,i=0,iv=setInterval(function(){i++;el.textContent=i;if(i>=n){el.textContent=n+'+';clearInterval(iv)}},160)}
+
+/* reveal on scroll */
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){
+var el=e.target;el.classList.add('in');
+el.querySelectorAll('[data-n]').forEach(count);
+if(el.classList.contains('tilt')){setTimeout(function(){el.style.transitionDelay='0ms'},1000)}
+io.unobserve(el)}})},{threshold:.12});
+d.querySelectorAll('.rv').forEach(function(el,i){el.style.transitionDelay=(i%4)*90+'ms';io.observe(el)});
+
+/* active nav link */
+var links=d.querySelectorAll('.links a[href^="#"]');
+var so=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){
+links.forEach(function(a){a.classList.toggle('active',a.getAttribute('href')==='#'+e.target.id)})}})},{rootMargin:'-45% 0px -50% 0px'});
+d.querySelectorAll('section[id]').forEach(function(s){so.observe(s)});
+
+/* 3D tilt on project cards */
+d.querySelectorAll('.tilt').forEach(function(c){
+c.addEventListener('mousemove',function(e){
+var b=c.getBoundingClientRect(),x=(e.clientX-b.left)/b.width-.5,y=(e.clientY-b.top)/b.height-.5;
+c.style.transform='perspective(800px) rotateX('+(-y*8)+'deg) rotateY('+(x*8)+'deg) translateY(-6px)'});
+c.addEventListener('mouseleave',function(){c.style.transform=''});
+});
+
+/* animated network background */
+var cv=d.getElementById('net'),cx=cv.getContext('2d'),W,H,P=[];
+function size(){W=cv.width=innerWidth;H=cv.height=innerHeight}
+size();addEventListener('resize',size);
+var N=innerWidth<700?28:58;
+for(var i=0;i<N;i++){P.push({x:Math.random()*W,y:Math.random()*H,vx:(Math.random()-.5)*.4,vy:(Math.random()-.5)*.4})}
+function draw(){
+cx.clearRect(0,0,W,H);cx.fillStyle=color;cx.strokeStyle=color;
+for(var i=0;i<P.length;i++){
+var p=P[i];p.x+=p.vx;p.y+=p.vy;
+if(p.x<0||p.x>W)p.vx*=-1;
+if(p.y<0||p.y>H)p.vy*=-1;
+cx.globalAlpha=.55;cx.beginPath();cx.arc(p.x,p.y,1.8,0,6.283);cx.fill();
+for(var j=i+1;j<P.length;j++){
+var q=P[j],dx=p.x-q.x,dy=p.y-q.y,dist=Math.sqrt(dx*dx+dy*dy);
+if(dist<130){cx.globalAlpha=(1-dist/130)*.22;cx.beginPath();cx.moveTo(p.x,p.y);cx.lineTo(q.x,q.y);cx.stroke()}
+}}
+requestAnimationFrame(draw)}
+if(!reduce){draw()}
+})();
+</script>
+</body>
+</html>
